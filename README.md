@@ -15,6 +15,8 @@ Dieses Repository enthält den Quellcode des **Open Government Data Handbuchs** 
 | 5       | Anleitungen (R, Excel, Metadatenverwaltung) |
 | 6       | Kontakt                                     |
 
+<span style="color:red">**TODO:** Inhaltsübersicht auf die neue Kapitelstruktur 3–7 aktualisieren, einschließlich «Daten bereitstellen» und «Checklisten & Anleitungen».</span>
+
 ## Technologie
 
 Das Handbuch wird mit [Docusaurus](https://docusaurus.io/) gebaut. Inhalte liegen als Markdown-Dateien in [`docs/`](docs/). Interaktive Komponenten sind als React-Komponenten in [`src/components/`](src/components/) ausgelagert.

@@ -1,9 +1,9 @@
 ---
-sidebar_position: 7
-sidebar_label: 6. Kontakt
+sidebar_position: 8
+sidebar_label: 7. Kontakt
 ---
 
-# 6. Kontakt
+# 7. Kontakt
 
 ## Fach- und Koordinationsstelle OGD
 

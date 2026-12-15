@@ -131,7 +131,7 @@ Als Beispiel dienen uns echte Daten zu Neubeschaffungen bei der kantonalen Fahrz
 </table>
 </CollapseCard>
 
-<CollapseCard title="Ziel: Eine OGD-konforme CSV-Datei" header={<>Die Datei wurde nach den <a href="/ogd-handbook/daten_struktur_format/datenstruktur">Prinzipien von Tidy Data</a> aufbereitet. Jede Zeile ist eine Beobachtung, jede Spalte eine Variable - keine zusammengefassten Zellen, keine Totale, keine Prozentwerte. So kann die Datei direkt maschinell weiterverarbeitet werden.</>} previewHeight={300}>
+<CollapseCard title="Ziel: Eine OGD-konforme CSV-Datei" header={<>Die Datei wurde nach den <a href="/ogd-handbook/daten/datenstruktur">Prinzipien von Tidy Data</a> aufbereitet. Jede Zeile ist eine Beobachtung, jede Spalte eine Variable - keine zusammengefassten Zellen, keine Totale, keine Prozentwerte. So kann die Datei direkt maschinell weiterverarbeitet werden.</>} previewHeight={300}>
 
 <table>
   <thead>

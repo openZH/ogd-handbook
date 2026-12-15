@@ -1,70 +1,32 @@
 ---
-id: datenformate
-title: Datenformate
-sidebar_label: Datenformate
-sidebar_position: 2
+id: datei-oder-api
+title: Datei oder API?
+sidebar_label: Datei oder API?
+sidebar_position: 1
 ---
 
-# Datenformate
+# Datei oder API?
 
-OGD müssen in einem offenen, maschinenlesbaren Format angeboten werden. Am effektivsten ist dafür eine gut dokumentierte, einfach anzuwendende offene Schnittstelle (API). Alternativ eignen sich offene (nicht-proprietäre) Dateiformate. Dafür haben sich einige Dateiformate als Standard durchgesetzt. Auch andere offene Dateiformate sind denkbar.
+OGD müssen offen und maschinenlesbar bereitgestellt werden. Maschinenlesbar heisst: Computersysteme können die Daten ohne manuelle Nacharbeit einlesen, verarbeiten und auswerten.
 
----
-
-## Tabulare Daten
-
-<table>
-<thead>
-<tr><th>Format</th><th>Endung</th><th>Verwendung</th></tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>CSV</strong></td>
-<td><code>.csv</code></td>
-<td>
-
-CSV ist das **Standardformat** für tabellarische Daten und wird für die meisten OGD-Datensätze genutzt. Es ist einfach, offen und gut für die Weiterverwendung geeignet. Auf folgendes muss geachtet werden:
-- **Zeichenkodierung:** UTF-8, bevorzugt UTF-8 BOM (verbessert die Darstellung in Programmen wie Excel)
-- **Trennzeichen:** Komma `,` (kein Semikolon)
-- **Dezimaltrennzeichen:** Punkt `.` (kein Komma)
-- **Erste Zeile:** Spaltenüberschrift (Header)
-
-</td>
-</tr>
-<tr>
-<td><strong>Parquet</strong></td>
-<td><code>.parquet</code></td>
-<td>Für sehr grosse Datenmengen</td>
-</tr>
-</tbody>
-</table>
-
-:::warning Warum Excel nicht geeignet ist
- Excel-Dateien sind im Verwaltungsalltag verbreitet, für OGD jedoch ungeeignet. Das Format ist proprietär, enthält oft Formatierungen, Formeln oder mehrere Tabellenblätter und erschwert damit die maschinelle Verarbeitung.
-:::
+Dafür gibt es zwei Wege: eine offene, gut dokumentierte Schnittstelle (API) oder eine Datei in einem offenen, nicht-proprietären Format. Unabhängig vom Weg gelten für die Inhalte dieselben Regeln, etwa die [Namenskonventionen](../daten/namenskonventionen) und [Datentypen](../daten/datentypen).
 
 ---
 
-## Strukturierte und verschachtelte Daten
+## Datei
 
-| Format | Endung | Verwendung |
-|--------|--------|------------|
-| **JSON** | `.json` | Verschachtelte oder hierarchische Strukturen |
-| **XML** | `.xml` | Strukturierte Daten |
+Eine Datei enthält den Datensatz als Ganzes und wird heruntergeladen. Es erleichtert den schnellen Einstieg und Auswertungen ohne Programmierkenntnisse.
 
----
+Welche Dateiformate sich eignen und wie eine Datei aktualisiert wird, steht unter [Datei](./dateiformate).
 
-## APIs
+## API
 
-Eine API (Application Programming Interface) ermöglicht den direkten, automatisierten Zugriff auf Daten ohne manuellen Download. APIs sind nicht nur für laufend aktualisierte Daten ideal, sondern grundsätzlich für alle Datensätze empfehlenswert. Sie lösen statische Dateidownloads schrittweise ab und machen Verwaltungsdaten zu jederzeit aktuellen Distributionen. Spannender Blog-Artikel dazu: [APIs für eine wandlungsfähige Verwaltung](https://medium.com/openzh/apis-f%C3%BCr-eine-wandlungsf%C3%A4hige-verwaltung-577ae07b6e55).
+Eine API (Application Programming Interface) ermöglicht den direkten, automatisierten Zugriff auf Daten ohne manuellen Download. Sie ist die richtige Wahl, wenn Daten (unter anderem) für die maschinelle Weiterverarbeitung gedacht sind, etwa für Anwendungen, Dashboards oder automatisierte Auswertungen (siehe «[DevOps for Data](https://do4ds.com/chapters/sec1/1-2-proj-arch.html#choose-the-right-presentation-layer)»).
+
+Da OGD grundsätzlich maschinenlesbar und weiterverwendbar sein sollen, sind APIs nicht nur für laufend aktualisierte Daten ideal, sondern für alle Datensätze empfehlenswert. Sie lösen statische Dateidownloads schrittweise ab und machen Verwaltungsdaten zu jederzeit aktuellen Distributionen. Spannender Blog-Artikel dazu: [APIs für eine wandlungsfähige Verwaltung](https://medium.com/openzh/apis-f%C3%BCr-eine-wandlungsf%C3%A4hige-verwaltung-577ae07b6e55).
+
+Wie eine gute API aufgebaut ist, beschreibt die Seite [API](./schnittstellen-api).
 
 :::info API direkt aus der Fachanwendung
 Stammen die Daten aus einer spezifischen Fachapplikation, bietet die Software häufig bereits eine API an. Es lohnt sich, dies gemeinsam mit dem Softwarehersteller zu prüfen.
 :::
-
----
-
-:::tip CSV mit KI prüfen
-Mit dem [CSV-Check](/anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
-:::
-

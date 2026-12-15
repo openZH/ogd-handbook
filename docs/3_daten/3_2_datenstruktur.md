@@ -1,11 +1,11 @@
 ---
 id: datenstruktur
-title: Datenstruktur
-sidebar_label: Datenstruktur
-sidebar_position: 3
+title: Datenstruktur (Tidy Data)
+sidebar_label: Datenstruktur (Tidy Data)
+sidebar_position: 2
 ---
 
-# Datenstruktur
+# Datenstruktur (Tidy Data)
 
 ## Tidy Data
 
@@ -120,5 +120,5 @@ reason: 'Jede Variable hat genau eine Spalte, jede Beobachtung genau eine Zeile,
 ---
 
 :::tip CSV mit KI prüfen
-Mit dem [CSV-Check](/anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
+Mit dem [CSV-Check](/checklisten_anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
 :::

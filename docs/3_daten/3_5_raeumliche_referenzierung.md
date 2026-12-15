@@ -2,7 +2,7 @@
 id: raeumliche-referenzierung
 title: Räumliche Referenzierung
 sidebar_label: Räumliche Referenzierung
-sidebar_position: 6
+sidebar_position: 5
 ---
 
 # Räumliche Referenzierung
@@ -28,5 +28,5 @@ Enthält die Distribution nur einen Gebietstyp, kann die Gebietstyp-Spalte wegge
 ---
 
 :::tip CSV mit KI prüfen
-Mit dem [CSV-Check](/anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
+Mit dem [CSV-Check](/checklisten_anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
 :::

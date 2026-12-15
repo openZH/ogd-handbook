@@ -1,17 +1,19 @@
 ---
-id: spaltenuberschriften
-title: Header und Datenzeilen
-sidebar_label: Header und Datenzeilen
-sidebar_position: 4
+id: namenskonventionen
+title: Namenskonventionen
+sidebar_label: Namenskonventionen
+sidebar_position: 3
 ---
 
-# Header und Datenzeilen
+# Namenskonventionen
 
 import Tag from '@site/src/components/Tag';
 
-## Header
+Diese Regeln gelten für alle Variablennamen: für Spaltenüberschriften in Dateien (z. B. CSV) ebenso wie für Feldnamen in APIs.
 
-Die erste Zeile eines Datensatzes enthält immer die Spaltenüberschriften (Header). Für diese Variablennamen gelten folgende Empfehlungen:
+## Variablennamen
+
+Für Spaltenüberschriften (Header) und Feldnamen gelten folgende Empfehlungen:
 
 | Empfehlung | <Tag text="✓ Gut" variant="good" /> | <Tag text="✗ Vermeiden" variant="bad" /> |
 |------------|------------------------------------------------|------------------------------------------------------|
@@ -25,9 +27,9 @@ Die erste Zeile eines Datensatzes enthält immer die Spaltenüberschriften (Head
 
 ---
 
-## Datenzeilen
+## Werte
 
-Ab der zweiten Zeile folgen die eigentlichen Daten. Für Datenzeilen gelten weniger strenge Regeln als für Spaltenüberschriften:
+Für die Werte selbst gelten folgende Empfehlungen:
 
 | Empfehlung | <Tag text="✓ Gut" variant="good" /> | <Tag text="✗ Vermeiden" variant="bad" /> |
 |------------|------------------------------------------------|------------------------------------------------------|
@@ -38,5 +40,5 @@ Ab der zweiten Zeile folgen die eigentlichen Daten. Für Datenzeilen gelten weni
 ---
 
 :::tip CSV mit KI prüfen
-Mit dem [CSV-Check](/anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
+Mit dem [CSV-Check](/checklisten_anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
 :::

@@ -9,7 +9,7 @@ sidebar_position: 1
 1. Dateiname unbenennen: Docusaurus ignoriert Dateien mit _-Prefix -> die Seite verschwindet aus der Sidebar und werden nicht mehr gebaut. Zum Einblenden einfach Prefix entfernen zu 5_1_sind_deine_daten_ogd_ready.md.
 2. Diese Hinweisbox auf Seite 2_4_datenschutz hinzufügen:
 :::tip Sind deine Daten OGD-ready?
-Mit dem [OGD-Check](/anleitungen/sind-das-ogd) kannst du prüfen, ob deine Daten OGD sind.
+Mit dem [OGD-Check](/checklisten_anleitungen/sind-das-ogd) kannst du prüfen, ob deine Daten OGD sind.
 :::
 
 

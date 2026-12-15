@@ -15,7 +15,7 @@ import ProcessStepper from '@site/src/components/ProcessStepper';
   {
     title: "Daten aufbereiten",
     emoji: "📂",
-    text: <>Daten als maschinenlesbare Distribution aufbereiten. Siehe: <a href="/ogd-handbook/daten_struktur_format/datenformate">Empfehlungen Daten</a> &amp; <a href="/ogd-handbook/anleitungen/daten-aufbereiten">Daten mit R aufbereiten</a>.</>,
+    text: <>Daten als maschinenlesbare Distribution aufbereiten. Siehe: <a href="/ogd-handbook/daten_bereitstellen/dateiformate">Empfehlungen Daten</a> &amp; <a href="/ogd-handbook/checklisten_anleitungen/daten-aufbereiten">Daten mit R aufbereiten</a>.</>,
   },
   {
     title: "Mit Metadaten beschreiben",
@@ -25,7 +25,7 @@ import ProcessStepper from '@site/src/components/ProcessStepper';
   {
     title: "In der MDV erfassen",
     emoji: "✏️",
-    text: <>Daten und Metadaten manuell in der Metadatenverwaltung (MDV) erfassen oder per Skript automatisiert einspielen. Siehe: <a href="/ogd-handbook/anleitungen/metadatenverwaltung">MDV Tutorial</a> &amp; <a href="/ogd-handbook/anleitungen/daten-aufbereiten">R-Package</a>.</>,
+    text: <>Daten und Metadaten manuell in der Metadatenverwaltung (MDV) erfassen oder per Skript automatisiert einspielen. Siehe: <a href="/ogd-handbook/checklisten_anleitungen/metadatenverwaltung">MDV Tutorial</a> &amp; <a href="/ogd-handbook/checklisten_anleitungen/daten-aufbereiten">R-Package</a>.</>,
   },
   {
     title: "Zur Prüfung freigeben",
@@ -35,7 +35,7 @@ import ProcessStepper from '@site/src/components/ProcessStepper';
   {
     title: "Aktualisieren",
     emoji: "🔄",
-    text: <>Distributionen und Metadaten <strong>laufend</strong> aktualisieren (manuell oder per Skript) sobald neue Daten oder Änderungen vorliegen.  Siehe: <a href="/ogd-handbook/anleitungen/metadatenverwaltung">MDV Tutorial</a> &amp; <a href="/ogd-handbook/anleitungen/daten-aufbereiten">R-Package</a>.</>,
+    text: <>Distributionen und Metadaten <strong>laufend</strong> aktualisieren (manuell oder per Skript) sobald neue Daten oder Änderungen vorliegen.  Siehe: <a href="/ogd-handbook/checklisten_anleitungen/metadatenverwaltung">MDV Tutorial</a> &amp; <a href="/ogd-handbook/checklisten_anleitungen/daten-aufbereiten">R-Package</a>.</>,
   }
 ]} />
 

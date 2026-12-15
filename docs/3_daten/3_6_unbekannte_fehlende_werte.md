@@ -2,7 +2,7 @@
 id: fehlende-werte
 title: Unbekannte und fehlende Werte
 sidebar_label: Fehlende Werte
-sidebar_position: 7
+sidebar_position: 6
 ---
 
 # Unbekannte und fehlende Werte
@@ -34,5 +34,5 @@ In den meisten Analysewerkzeugen wird ein leeres CSV-Feld automatisch als `NULL`
 ---
 
 :::tip CSV mit KI prüfen
-Mit dem [CSV-Check](/anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
+Mit dem [CSV-Check](/checklisten_anleitungen/csv-mit-ki-pruefen) kannst du deine Distribution auf die Einhaltung des OGD-Datenstandards prüfen.
 :::
