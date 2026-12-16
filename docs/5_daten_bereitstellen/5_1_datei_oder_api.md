@@ -1,11 +1,10 @@
 ---
-id: datei-oder-api
-title: Datei oder API?
-sidebar_label: Datei oder API?
+id: dateidownload-oder-api
+title: Dateidownload oder API?
+sidebar_label: Dateidownload oder API?
 sidebar_position: 1
 ---
-
-# Datei oder API?
+# Dateidownload oder API?
 
 OGD müssen offen und maschinenlesbar bereitgestellt werden. Maschinenlesbar heisst: Computersysteme können die Daten ohne manuelle Nacharbeit einlesen, verarbeiten und auswerten.
 
