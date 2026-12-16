@@ -15,7 +15,7 @@ Wenn eine Distribution mehrere Gebietstypen enthält (z.B. Bezirke und Gemeinden
 
 | jahr | gebietstyp_code | gebietstyp_name | gebiet_code | gebiet_name | ... |
 |------|-----------------|-----------------|-------------|-------------|-----|
-| 2000 | 2 | Bezirk | 101 | Bezirk Affoltern | ... |
+| 2000 | 2 | Bezirk | 101 | Affoltern | ... |
 | 2000 | 3 | Gemeinde | 230 | Winterthur | ... |
 
 Enthält die Distribution nur einen Gebietstyp, kann die Gebietstyp-Spalte weggelassen werden:
