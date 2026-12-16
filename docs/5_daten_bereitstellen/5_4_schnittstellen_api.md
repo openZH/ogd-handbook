@@ -25,8 +25,8 @@ Die OpenAPI Specification ist der verbreitete Standard, um eine API maschinenles
 
 Daraus lassen sich automatisch Dokumentation (z.B. mit Swagger UI), Tests und Client-Code erzeugen. Viele Frameworks (z.B. plumber in R) erstellen die Beschreibung direkt aus dem Code.
 
-:::tip API im MDV dokumentieren
-Die Dokumentation der API wird im MDV im Metadatenfeld «Weitere Informationen» verlinkt. Ist kein Link verfügbar wird sie als zusätzliche Distribution erfasst.
+:::tip API in der Metadatenverwaltung (MDV) dokumentieren
+Die Dokumentation der API wird in der [Metadatenverwaltung](../6_checklisten_anleitungen/6_5_anleitungen_metadatenverwaltung.md) im [Metadatenfeld](../4_metadaten/) «Weitere Informationen» verlinkt. Ist kein Link verfügbar wird sie als zusätzliche Distribution erfasst.
 :::
 
 ### Benennung der Endpunkte
