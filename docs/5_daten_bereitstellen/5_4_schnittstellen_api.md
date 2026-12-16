@@ -25,9 +25,13 @@ Die OpenAPI Specification ist der verbreitete Standard, um eine API maschinenles
 
 Daraus lassen sich automatisch Dokumentation (z.B. mit Swagger UI), Tests und Client-Code erzeugen. Viele Frameworks (z.B. plumber in R) erstellen die Beschreibung direkt aus dem Code.
 
+:::tip API im MDV dokumentieren
+Die Dokumentation der API wird im MDV im Metadatenfeld «Weitere Informationen» verlinkt. Ist kein Link verfügbar wird sie als zusätzliche Distribution erfasst.
+:::
+
 ### Benennung der Endpunkte
 
-Endpunkte heissen wie die Ressource, die sie liefern: als Nomen im Plural.  Verben gehören nicht in die URL, denn die Aktion steckt bereits in der HTTP-Methode (z. B. GET).
+Endpunkte heissen wie die Ressource, die sie liefern: als Nomen im Plural. Verben gehören nicht in die URL, denn die Aktion steckt bereits in der HTTP-Methode (z. B. GET).
 
 ✅ `/gemeinden` ➡️ Liste aller Gemeinden
 
