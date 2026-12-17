@@ -86,6 +86,7 @@ Bei Fehlern ist verständliche Meldung hilfreich, die erklärt, was schiefging. 
   "detail": "Es gibt keine Gemeinde mit der ID 9999."
 }
 ```
+Achtung: Der Status in der Meldung ersetzt den HTTP-Statuscode nicht, beide müssen übereinstimmen. Ein häufiger Fehler: Die API antwortet mit `200` (erfolgreich), im Inhalt steht aber `"status": 404`. Programme werten dann die Fehlermeldung als gültige Daten aus.
 
 ### Rückwärtskompatibilität
 Sobald eine API veröffentlicht ist bauen User Skripte, Pipelines und Analysen darauf auf. Änderungen dürfen diese nicht unbemerkt brechen:
@@ -93,14 +94,19 @@ Sobald eine API veröffentlicht ist bauen User Skripte, Pipelines und Analysen d
 - **Unproblematisch:** neue Endpunkte, Parameter oder Felder hinzufügen
 - **Brechend:** Endpunkte oder Felder entfernen, umbenennen oder deren Datentyp ändern
 
-Sind brechende Änderungen nötig, erhält die API eine neue Hauptversion. Die alte Version bleibt während einer angekündigten Übergangszeit verfügbar.
+Sind kritische Änderungen nötig, erhält die API eine neue Hauptversion. Meist steht diese direkt in der URL:
+
+✅ `https://example-api.ch/v1/gemeinden` ➡️ bisherige Version, bleibt während einer angekündigten Übergangszeit verfügbar
+
+✅ `https://example-api.ch/v2/gemeinden` ➡️ neue Version mit grossen Änderungen
+
+Vorbeugend hilft es auch, Listen nicht direkt als Array zurückzugeben, sondern in ein Objekt zu verpacken. Einem Objekt lassen sich später neue Felder hinzufügen, ohne dass bestehende Abfragen brechen.
 
 ### HTTPS
 Alle API-Aufrufe müssen über HTTPS erfolgen. Auch wenn OGD öffentlich sind, stellt die Verschlüsselung sicher, dass die Daten unterwegs nicht verändert werden. Zudem blockieren viele Browser und Werkzeuge unverschlüsselte HTTP-Verbindungen.
 
 ### Offener Zugang
-OGD-APIs sollen ohne Registrierung oder API-Schlüssel nutzbar sein. Damit Webanwendungen die API direkt im Browser abfragen können, müssen sie Zugriffe von anderen Domains (CORS) erlauben. Um Überlastung zu vermeiden, kann die Anzahl Anfragen begrenzt werden. 
-
+OGD-APIs sollen ohne Registrierung oder API-Schlüssel nutzbar sein. 
 
 ## Gutes Beispiel aus dem Kanton Zürich
 
